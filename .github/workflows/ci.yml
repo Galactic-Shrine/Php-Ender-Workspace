@@ -27,3 +27,42 @@ jobs:
         run: composer run lint
       - name: PHPUnit 13 tests
         run: composer run test
+
+  distributed-integration:
+    runs-on: ubuntu-latest
+    services:
+      redis:
+        image: redis:7-alpine
+        ports:
+          - 6379:6379
+        options: >-
+          --health-cmd "redis-cli ping"
+          --health-interval 10s
+          --health-timeout 5s
+          --health-retries 8
+      rabbitmq:
+        image: rabbitmq:3-management-alpine
+        ports:
+          - 5672:5672
+        options: >-
+          --health-cmd "rabbitmq-diagnostics -q ping"
+          --health-interval 10s
+          --health-timeout 5s
+          --health-retries 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: shivammathur/setup-php@v2
+        with:
+          php-version: '8.4'
+          extensions: redis, sockets, dom, mbstring, xml, xmlwriter, pdo_sqlite
+          coverage: none
+          tools: composer:v2
+      - name: Install monorepo dependencies
+        run: composer install --no-interaction --prefer-dist --no-progress
+      - name: Install optional AMQP adapter dependency for integration
+        run: composer require --dev 'php-amqplib/php-amqplib:^3.7' --no-interaction --no-progress
+      - name: Redis and RabbitMQ integration tests
+        env:
+          ENDER_TEST_REDIS_HOST: 127.0.0.1
+          ENDER_TEST_AMQP_HOST: 127.0.0.1
+        run: composer run test:integration
