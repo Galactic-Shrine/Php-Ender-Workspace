@@ -1,10 +1,9 @@
 /vendor/
 /.phpunit.cache/
 /.phpunit.result.cache
+/coverage/
 /.idea/
 /.vscode/
-*.log
+/var/
 .env.local
-
 .env.*.local
-.env.local.php

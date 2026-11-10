@@ -1,9 +1,9 @@
-name: PHP quality gates
+name: Ender PHP quality gates
 on:
   push:
   pull_request:
 jobs:
-  test:
+  phpunit:
     runs-on: ubuntu-latest
     strategy:
       fail-fast: false
@@ -14,15 +14,16 @@ jobs:
       - uses: shivammathur/setup-php@v2
         with:
           php-version: ${{ matrix.php }}
-          extensions: dom, libxml
+          extensions: dom, libxml, mbstring, xml, xmlwriter, pdo_sqlite
           coverage: none
-      - name: Check Composer package manifests
+          tools: composer:v2
+      - name: Validate package manifests
         run: |
           composer validate --strict composer.json
           for file in src/GalacticShrine/Ender/*/*/composer.json; do composer validate --strict "$file"; done
-      - name: Install local path repositories
-        run: composer install --no-interaction --prefer-dist
-      - name: Check PHP syntax
+      - name: Install dependencies and PHPUnit
+        run: composer install --no-interaction --prefer-dist --no-progress
+      - name: PHP syntax
         run: composer run lint
-      - name: Run independent integration tests
+      - name: PHPUnit 13 tests
         run: composer run test
