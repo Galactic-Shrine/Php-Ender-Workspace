@@ -20,7 +20,7 @@ jobs:
       - name: Validate package manifests
         run: |
           composer validate --strict composer.json
-          for file in src/GalacticShrine/Ender/*/*/composer.json; do composer validate --strict "$file"; done
+          for file in src/GalacticShrine/Ender/*/*/composer.json projects/OdysseyTE/composer.json skeletons/web/composer.json; do composer validate --strict "$file"; done
       - name: Install dependencies and PHPUnit
         run: composer install --no-interaction --prefer-dist --no-progress
       - name: PHP syntax
