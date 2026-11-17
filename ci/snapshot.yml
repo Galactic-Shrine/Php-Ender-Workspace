@@ -1,0 +1,121 @@
+name: Ender PHP quality gates
+on:
+  push:
+  pull_request:
+defaults:
+  run:
+    working-directory: Php-Ender-QualityAssurance
+jobs:
+  phpunit:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        php: ['8.4', '8.5']
+    steps:
+      - uses: actions/checkout@v4
+      - uses: shivammathur/setup-php@v2
+        with:
+          php-version: ${{ matrix.php }}
+          extensions: dom, libxml, mbstring, xml, xmlwriter, pdo_sqlite, pdo_mysql, yaml
+          coverage: none
+          tools: composer:v2
+      - name: Validate package manifests
+        run: php ../Php-Ender-Workspace/tools/validate.php
+      - name: Install dependencies and PHPUnit
+        run: composer install --no-interaction --prefer-dist --no-progress
+      - name: Install independent applications
+        run: php ../Php-Ender-Workspace/tools/applications.php install
+      - name: Application scenarios and SQLite lifecycle
+        run: php ../Php-Ender-Workspace/tools/applications.php test
+      - name: PHP syntax
+        run: composer run lint
+      - name: PHPUnit 13 tests
+        run: composer run test
+
+  distributed-integration:
+    runs-on: ubuntu-latest
+    services:
+      redis:
+        image: redis:7-alpine
+        ports:
+          - 6379:6379
+        options: >-
+          --health-cmd "redis-cli ping"
+          --health-interval 10s
+          --health-timeout 5s
+          --health-retries 8
+      rabbitmq:
+        image: rabbitmq:3-management-alpine
+        ports:
+          - 5672:5672
+        options: >-
+          --health-cmd "rabbitmq-diagnostics -q ping"
+          --health-interval 10s
+          --health-timeout 5s
+          --health-retries 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: shivammathur/setup-php@v2
+        with:
+          php-version: '8.4'
+          extensions: redis, sockets, dom, mbstring, xml, xmlwriter, pdo_sqlite
+          coverage: none
+          tools: composer:v2
+      - name: Install quality assurance dependencies
+        run: composer install --no-interaction --prefer-dist --no-progress
+      - name: Install optional AMQP adapter dependency for integration
+        run: composer require --dev 'php-amqplib/php-amqplib:^3.7' --no-interaction --no-progress
+      - name: Redis and RabbitMQ integration tests
+        env:
+          ENDER_TEST_REDIS_HOST: 127.0.0.1
+          ENDER_TEST_AMQP_HOST: 127.0.0.1
+        run: composer run test:integration
+
+  storage-integration:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        php: ['8.4', '8.5']
+    services:
+      mysql:
+        image: mysql:8.4
+        env:
+          MYSQL_ROOT_PASSWORD: ender_ci
+          MYSQL_DATABASE: ender_test_ci
+        ports:
+          - 3306:3306
+        options: >-
+          --health-cmd "mysqladmin ping --silent"
+          --health-interval 5s
+          --health-timeout 5s
+          --health-retries 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: shivammathur/setup-php@v2
+        with:
+          php-version: ${{ matrix.php }}
+          extensions: dom, mbstring, xml, xmlwriter, pdo_sqlite, pdo_mysql, yaml
+          coverage: none
+          tools: composer:v2
+      - name: Install dependencies
+        run: composer install --no-interaction --prefer-dist --no-progress
+      - name: Real MySQL storage and Doctrine integration
+        env:
+          ENDER_TEST_STORAGE_MYSQL_DSN: 'mysql:host=127.0.0.1;port=3306;dbname=ender_test_ci;charset=utf8mb4'
+          ENDER_TEST_DOCTRINE_MYSQL_HOST: 127.0.0.1
+          ENDER_TEST_DOCTRINE_MYSQL_DATABASE: ender_test_ci
+          ENDER_TEST_STORAGE_MYSQL_USER: root
+          ENDER_TEST_STORAGE_MYSQL_PASSWORD: ender_ci
+        run: php vendor/bin/phpunit --configuration phpunit.integration.xml --filter "MysqlStorageIntegrationTest|DoctrineMysqlIntegrationTest|DoctrineExtensionsMysqlIntegrationTest"
+      - name: Install MySQL application
+        run: composer --working-dir=../Php-Ender-DemoMySQL install --no-interaction --prefer-dist --no-progress --no-scripts
+      - name: MySQL application migration and HTTP lifecycle
+        env:
+          ENDER_TEST_APP_DATABASE: ender_test_ci
+          DB_HOST: 127.0.0.1
+          DB_PORT: 3306
+          DB_USER: root
+          DB_PASSWORD: ender_ci
+        run: php ../Php-Ender-DemoMySQL/tests/database.php

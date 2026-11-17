@@ -1,0 +1,452 @@
+{
+  "format": 1,
+  "version": "0.1.0-alpha.15",
+  "projects": [
+    {
+      "name": "galactic-shrine/odyssey",
+      "directory": "Php-OdysseyTE",
+      "previous": "projects/OdysseyTE",
+      "kind": "package"
+    },
+    {
+      "name": "galactic-shrine/odyssey-admin",
+      "directory": "Php-OdysseyTEAdmin",
+      "previous": "projects/OdysseyTEAdmin",
+      "kind": "package"
+    },
+    {
+      "name": "ender/skeleton-web",
+      "directory": "Php-Ender-SkeletonWeb",
+      "previous": "skeletons/web",
+      "kind": "application"
+    },
+    {
+      "name": "ender/authentication-rate-limiter",
+      "directory": "Php-Ender-AuthenticationRateLimiter",
+      "previous": "src/GalacticShrine/Ender/Bridge/AuthenticationRateLimiter",
+      "kind": "package"
+    },
+    {
+      "name": "ender/identity-gsid",
+      "directory": "Php-Ender-GsId",
+      "previous": "src/GalacticShrine/Ender/Bridge/GsId",
+      "kind": "package"
+    },
+    {
+      "name": "ender/http-rate-limiter",
+      "directory": "Php-Ender-HttpRateLimiter",
+      "previous": "src/GalacticShrine/Ender/Bridge/HttpRateLimiter",
+      "kind": "package"
+    },
+    {
+      "name": "ender/http-security",
+      "directory": "Php-Ender-HttpSecurity",
+      "previous": "src/GalacticShrine/Ender/Bridge/HttpSecurity",
+      "kind": "package"
+    },
+    {
+      "name": "ender/http-session",
+      "directory": "Php-Ender-HttpSession",
+      "previous": "src/GalacticShrine/Ender/Bridge/HttpSession",
+      "kind": "package"
+    },
+    {
+      "name": "ender/odyssey-bridge",
+      "directory": "Php-Ender-OdysseyBridge",
+      "previous": "src/GalacticShrine/Ender/Bridge/Odyssey",
+      "kind": "package"
+    },
+    {
+      "name": "ender/odyssey-admin-bridge",
+      "directory": "Php-Ender-OdysseyAdminBridge",
+      "previous": "src/GalacticShrine/Ender/Bridge/OdysseyAdmin",
+      "kind": "package"
+    },
+    {
+      "name": "ender/odyssey-storage",
+      "directory": "Php-Ender-OdysseyStorage",
+      "previous": "src/GalacticShrine/Ender/Bridge/OdysseyStorage",
+      "kind": "package"
+    },
+    {
+      "name": "ender/messenger-rabbitmq",
+      "directory": "Php-Ender-RabbitMqMessenger",
+      "previous": "src/GalacticShrine/Ender/Bridge/RabbitMqMessenger",
+      "kind": "package"
+    },
+    {
+      "name": "ender/redis-client",
+      "directory": "Php-Ender-RedisClient",
+      "previous": "src/GalacticShrine/Ender/Bridge/RedisClient",
+      "kind": "package"
+    },
+    {
+      "name": "ender/messenger-redis",
+      "directory": "Php-Ender-RedisMessenger",
+      "previous": "src/GalacticShrine/Ender/Bridge/RedisMessenger",
+      "kind": "package"
+    },
+    {
+      "name": "ender/session-redis",
+      "directory": "Php-Ender-RedisSession",
+      "previous": "src/GalacticShrine/Ender/Bridge/RedisSession",
+      "kind": "package"
+    },
+    {
+      "name": "ender/messenger-sqlite",
+      "directory": "Php-Ender-SQLiteMessenger",
+      "previous": "src/GalacticShrine/Ender/Bridge/SQLiteMessenger",
+      "kind": "package"
+    },
+    {
+      "name": "ender/rate-limiter-sqlite",
+      "directory": "Php-Ender-SQLiteRateLimiter",
+      "previous": "src/GalacticShrine/Ender/Bridge/SQLiteRateLimiter",
+      "kind": "package"
+    },
+    {
+      "name": "ender/session-sqlite",
+      "directory": "Php-Ender-SQLiteSession",
+      "previous": "src/GalacticShrine/Ender/Bridge/SQLiteSession",
+      "kind": "package"
+    },
+    {
+      "name": "ender/storage-config",
+      "directory": "Php-Ender-StorageConfig",
+      "previous": "src/GalacticShrine/Ender/Bridge/StorageConfig",
+      "kind": "package"
+    },
+    {
+      "name": "ender/exception-bundle",
+      "directory": "Php-Ender-ExceptionBundle",
+      "previous": "src/GalacticShrine/Ender/Bundle/ExceptionBundle",
+      "kind": "package"
+    },
+    {
+      "name": "ender/framework-bundle",
+      "directory": "Php-Ender-FrameworkBundle",
+      "previous": "src/GalacticShrine/Ender/Bundle/FrameworkBundle",
+      "kind": "package"
+    },
+    {
+      "name": "ender/webapp-bundle",
+      "directory": "Php-Ender-WebAppBundle",
+      "previous": "src/GalacticShrine/Ender/Bundle/WebAppBundle",
+      "kind": "package"
+    },
+    {
+      "name": "ender/asset",
+      "directory": "Php-Ender-Asset",
+      "previous": "src/GalacticShrine/Ender/Component/Asset",
+      "kind": "package"
+    },
+    {
+      "name": "ender/authentication",
+      "directory": "Php-Ender-Authentication",
+      "previous": "src/GalacticShrine/Ender/Component/Authentication",
+      "kind": "package"
+    },
+    {
+      "name": "ender/config",
+      "directory": "Php-Ender-Config",
+      "previous": "src/GalacticShrine/Ender/Component/Config",
+      "kind": "package"
+    },
+    {
+      "name": "ender/console",
+      "directory": "Php-Ender-Console",
+      "previous": "src/GalacticShrine/Ender/Component/Console",
+      "kind": "package"
+    },
+    {
+      "name": "ender/security-csrf",
+      "directory": "Php-Ender-Csrf",
+      "previous": "src/GalacticShrine/Ender/Component/Csrf",
+      "kind": "package"
+    },
+    {
+      "name": "ender/dependency-injection",
+      "directory": "Php-Ender-DependencyInjection",
+      "previous": "src/GalacticShrine/Ender/Component/DependencyInjection",
+      "kind": "package"
+    },
+    {
+      "name": "ender/dotenv",
+      "directory": "Php-Ender-DotEnv",
+      "previous": "src/GalacticShrine/Ender/Component/DotEnv",
+      "kind": "package"
+    },
+    {
+      "name": "ender/event-dispatcher",
+      "directory": "Php-Ender-EventDispatcher",
+      "previous": "src/GalacticShrine/Ender/Component/EventDispatcher",
+      "kind": "package"
+    },
+    {
+      "name": "ender/http-foundation",
+      "directory": "Php-Ender-HttpFoundation",
+      "previous": "src/GalacticShrine/Ender/Component/HttpFoundation",
+      "kind": "package"
+    },
+    {
+      "name": "ender/http-kernel",
+      "directory": "Php-Ender-HttpKernel",
+      "previous": "src/GalacticShrine/Ender/Component/HttpKernel",
+      "kind": "package"
+    },
+    {
+      "name": "ender/identity",
+      "directory": "Php-Ender-Identity",
+      "previous": "src/GalacticShrine/Ender/Component/Identity",
+      "kind": "package"
+    },
+    {
+      "name": "ender/messenger",
+      "directory": "Php-Ender-Messenger",
+      "previous": "src/GalacticShrine/Ender/Component/Messenger",
+      "kind": "package"
+    },
+    {
+      "name": "ender/plugins",
+      "directory": "Php-Ender-Plugins",
+      "previous": "src/GalacticShrine/Ender/Component/Plugin",
+      "kind": "package"
+    },
+    {
+      "name": "ender/rate-limiter",
+      "directory": "Php-Ender-RateLimiter",
+      "previous": "src/GalacticShrine/Ender/Component/RateLimiter",
+      "kind": "package"
+    },
+    {
+      "name": "ender/routing",
+      "directory": "Php-Ender-Routing",
+      "previous": "src/GalacticShrine/Ender/Component/Routing",
+      "kind": "package"
+    },
+    {
+      "name": "ender/runtime",
+      "directory": "Php-Ender-Runtime",
+      "previous": "src/GalacticShrine/Ender/Component/Runtime",
+      "kind": "package"
+    },
+    {
+      "name": "ender/security",
+      "directory": "Php-Ender-Security",
+      "previous": "src/GalacticShrine/Ender/Component/Security",
+      "kind": "package"
+    },
+    {
+      "name": "ender/session",
+      "directory": "Php-Ender-Session",
+      "previous": "src/GalacticShrine/Ender/Component/Session",
+      "kind": "package"
+    },
+    {
+      "name": "ender/storage",
+      "directory": "Php-Ender-Storage",
+      "previous": "src/GalacticShrine/Ender/Component/Storage",
+      "kind": "package"
+    },
+    {
+      "name": "ender/template",
+      "directory": "Php-Ender-Template",
+      "previous": "src/GalacticShrine/Ender/Component/Template",
+      "kind": "package"
+    },
+    {
+      "name": "ender/text-manager",
+      "directory": "Php-Ender-TextManager",
+      "previous": "src/GalacticShrine/Ender/Component/TextManager",
+      "kind": "package"
+    },
+    {
+      "name": "ender/worker",
+      "directory": "Php-Ender-Worker",
+      "previous": "src/GalacticShrine/Ender/Component/Worker",
+      "kind": "package"
+    },
+    {
+      "name": "ender/identity-contracts",
+      "directory": "Php-Ender-IdentityContracts",
+      "previous": "src/GalacticShrine/Ender/Contracts/Identity",
+      "kind": "package"
+    },
+    {
+      "name": "galactic-shrine/translation-contracts",
+      "directory": "Php-Ender-TranslationContracts",
+      "previous": "src/GalacticShrine/Ender/Contracts/Translation",
+      "kind": "package"
+    },
+    {
+      "name": "ender/framework",
+      "directory": "Php-Ender-Framework",
+      "previous": "src/GalacticShrine/Ender/Distribution/Framework",
+      "kind": "package"
+    },
+    {
+      "name": "ender/webapp",
+      "directory": "Php-Ender-WebApp",
+      "previous": "src/GalacticShrine/Ender/Distribution/WebApp",
+      "kind": "package"
+    },
+    {
+      "kind": "package",
+      "directory": "Php-Ender-StorageMigration",
+      "previous": null,
+      "name": "ender/storage-migration"
+    },
+    {
+      "previous": null,
+      "name": "ender/doctrine-dbal",
+      "directory": "Php-Ender-DoctrineDbal",
+      "kind": "package"
+    },
+    {
+      "previous": null,
+      "name": "ender/doctrine-orm",
+      "directory": "Php-Ender-DoctrineOrm",
+      "kind": "package"
+    },
+    {
+      "previous": null,
+      "name": "ender/doctrine-migrations",
+      "directory": "Php-Ender-DoctrineMigrations",
+      "kind": "package"
+    },
+    {
+      "kind": "package",
+      "name": "ender/doctrine-gsid",
+      "previous": null,
+      "directory": "Php-Ender-DoctrineGsId"
+    },
+    {
+      "kind": "package",
+      "name": "ender/doctrine-console",
+      "previous": null,
+      "directory": "Php-Ender-DoctrineConsole"
+    },
+    {
+      "directory": "Php-Ender-Application",
+      "previous": null,
+      "kind": "package",
+      "name": "ender/application"
+    },
+    {
+      "directory": "Php-Ender-DemoWeb",
+      "previous": null,
+      "kind": "application",
+      "name": "ender/demo-web"
+    },
+    {
+      "directory": "Php-Ender-DemoApi",
+      "previous": null,
+      "kind": "application",
+      "name": "ender/demo-api"
+    },
+    {
+      "directory": "Php-Ender-DemoMySQL",
+      "previous": null,
+      "kind": "application",
+      "name": "ender/demo-mysql"
+    },
+    {
+      "directory": "Php-Ender-DemoSQLite",
+      "previous": null,
+      "kind": "application",
+      "name": "ender/demo-sqlite"
+    },
+    {
+      "directory": "Php-Ender-DemoConsole",
+      "previous": null,
+      "kind": "application",
+      "name": "ender/demo-console"
+    },
+    {
+      "directory": "Php-Ender-DemoPlugins",
+      "previous": null,
+      "kind": "application",
+      "name": "ender/demo-plugins"
+    },
+    {
+      "directory": "Php-Ender-DemoRateLimiter",
+      "previous": null,
+      "kind": "application",
+      "name": "ender/demo-rate-limiter"
+    },
+    {
+      "directory": "Php-Ender-DemoSecurity",
+      "previous": null,
+      "kind": "application",
+      "name": "ender/demo-security"
+    },
+    {
+      "directory": "Php-Ender-DemoWorker",
+      "previous": null,
+      "kind": "application",
+      "name": "ender/demo-worker"
+    },
+    {
+      "directory": "Php-Ender-DemoSQLiteMessenger",
+      "previous": null,
+      "kind": "application",
+      "name": "ender/demo-sqlite-messenger"
+    },
+    {
+      "directory": "Php-Ender-DemoStorageMigration",
+      "previous": null,
+      "kind": "application",
+      "name": "ender/demo-storage-migration"
+    },
+    {
+      "directory": "Php-Ender-DemoHttpMiddleware",
+      "previous": null,
+      "kind": "application",
+      "name": "ender/demo-http-middleware"
+    },
+    {
+      "directory": "Php-Ender-DemoHttpSecurity",
+      "previous": null,
+      "kind": "application",
+      "name": "ender/demo-http-security"
+    },
+    {
+      "directory": "Php-Ender-DemoDotEnv",
+      "previous": null,
+      "kind": "application",
+      "name": "ender/demo-dotenv"
+    }
+  ],
+  "support": [
+    {
+      "role": "Workspace inventory and tooling",
+      "directory": "Php-Ender-Workspace"
+    },
+    {
+      "role": "Cross-package tests",
+      "directory": "Php-Ender-QualityAssurance"
+    },
+    {
+      "role": "Architecture, migration and release documentation",
+      "directory": "Php-Ender-Documentation"
+    },
+    {
+      "role": "Catalogue linking independent demonstration applications",
+      "directory": "Php-Ender-Examples"
+    }
+  ],
+  "migration": {
+    "backupSha256": "546F7D6761B0A693540B26FB35B025C74B6708FC7388C5FE039C27A384FC8D8F",
+    "preservedFiles": 436,
+    "packageMovesVerified": 48,
+    "backup": "C:\\Users\\Kizuna\\AppData\\Local\\Temp\\Ender-alpha11-before-split-4f91b00a16644ffb905288fd1ac88c67.zip"
+  },
+  "applicationMigration": {
+    "skeletonArchive": "D:/Php-Ender-Workspace/var/alpha14-skeleton",
+    "examplesArchive": "D:/Php-Ender-Workspace/var/alpha14-examples",
+    "backupSha256": "2E2F2BC459765EF5D0E597A43C093CEB2C09C36F6A03AB6F4022C6DE9818D0A7",
+    "backup": "C:/Users/Kizuna/AppData/Local/Temp/Ender-alpha14-before-alpha15-68d6d64a5704408ca712e6d2ce838ddd.zip",
+    "generatorLanguage": "C#",
+    "generatorStatus": "planned"
+  }
+}
