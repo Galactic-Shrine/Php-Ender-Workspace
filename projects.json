@@ -333,85 +333,85 @@
       "name": "ender/application"
     },
     {
-      "directory": "Php-Ender-DemoWeb",
+      "directory": "『Aide』 Demo/Php-Ender-DemoWeb",
       "previous": null,
       "kind": "application",
       "name": "ender/demo-web"
     },
     {
-      "directory": "Php-Ender-DemoApi",
+      "directory": "『Aide』 Demo/Php-Ender-DemoApi",
       "previous": null,
       "kind": "application",
       "name": "ender/demo-api"
     },
     {
-      "directory": "Php-Ender-DemoMySQL",
+      "directory": "『Aide』 Demo/Php-Ender-DemoMySQL",
       "previous": null,
       "kind": "application",
       "name": "ender/demo-mysql"
     },
     {
-      "directory": "Php-Ender-DemoSQLite",
+      "directory": "『Aide』 Demo/Php-Ender-DemoSQLite",
       "previous": null,
       "kind": "application",
       "name": "ender/demo-sqlite"
     },
     {
-      "directory": "Php-Ender-DemoConsole",
+      "directory": "『Aide』 Demo/Php-Ender-DemoConsole",
       "previous": null,
       "kind": "application",
       "name": "ender/demo-console"
     },
     {
-      "directory": "Php-Ender-DemoPlugins",
+      "directory": "『Aide』 Demo/Php-Ender-DemoPlugins",
       "previous": null,
       "kind": "application",
       "name": "ender/demo-plugins"
     },
     {
-      "directory": "Php-Ender-DemoRateLimiter",
+      "directory": "『Aide』 Demo/Php-Ender-DemoRateLimiter",
       "previous": null,
       "kind": "application",
       "name": "ender/demo-rate-limiter"
     },
     {
-      "directory": "Php-Ender-DemoSecurity",
+      "directory": "『Aide』 Demo/Php-Ender-DemoSecurity",
       "previous": null,
       "kind": "application",
       "name": "ender/demo-security"
     },
     {
-      "directory": "Php-Ender-DemoWorker",
+      "directory": "『Aide』 Demo/Php-Ender-DemoWorker",
       "previous": null,
       "kind": "application",
       "name": "ender/demo-worker"
     },
     {
-      "directory": "Php-Ender-DemoSQLiteMessenger",
+      "directory": "『Aide』 Demo/Php-Ender-DemoSQLiteMessenger",
       "previous": null,
       "kind": "application",
       "name": "ender/demo-sqlite-messenger"
     },
     {
-      "directory": "Php-Ender-DemoStorageMigration",
+      "directory": "『Aide』 Demo/Php-Ender-DemoStorageMigration",
       "previous": null,
       "kind": "application",
       "name": "ender/demo-storage-migration"
     },
     {
-      "directory": "Php-Ender-DemoHttpMiddleware",
+      "directory": "『Aide』 Demo/Php-Ender-DemoHttpMiddleware",
       "previous": null,
       "kind": "application",
       "name": "ender/demo-http-middleware"
     },
     {
-      "directory": "Php-Ender-DemoHttpSecurity",
+      "directory": "『Aide』 Demo/Php-Ender-DemoHttpSecurity",
       "previous": null,
       "kind": "application",
       "name": "ender/demo-http-security"
     },
     {
-      "directory": "Php-Ender-DemoDotEnv",
+      "directory": "『Aide』 Demo/Php-Ender-DemoDotEnv",
       "previous": null,
       "kind": "application",
       "name": "ender/demo-dotenv"
@@ -448,5 +448,11 @@
     "backup": "C:/Users/Kizuna/AppData/Local/Temp/Ender-alpha14-before-alpha15-68d6d64a5704408ca712e6d2ce838ddd.zip",
     "generatorLanguage": "C#",
     "generatorStatus": "planned"
+  },
+  "demoLocation": {
+    "count": 14,
+    "evidence": "var/demos-location-9ff0c0ed214044dbbaa43801dd78a5bd",
+    "directory": "『Aide』 Demo",
+    "movedAt": "2026-11-17"
   }
 }

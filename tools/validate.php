@@ -7,7 +7,7 @@ $Directories = [];
 $Manifests = 0;
 foreach (array_merge($Inventory['projects'], $Inventory['support']) as $Project) {
     $Name = $Project['directory'];
-    if (!preg_match('/\APhp-(?:Ender-[A-Za-z0-9]+|OdysseyTE(?:Admin)?)\z/', $Name) || isset($Directories[$Name])) {
+    if (!preg_match('/\A(?:Php-(?:Ender-[A-Za-z0-9]+|OdysseyTE(?:Admin)?)|『Aide』 Demo\/Php-Ender-Demo[A-Za-z0-9]+)\z/u', $Name) || isset($Directories[$Name])) {
         throw new RuntimeException('Invalid or duplicate project directory: ' . $Name);
     }
     $Directories[$Name] = true;

@@ -237,59 +237,59 @@
       "name": "Php-Ender-Application"
     },
     {
-      "path": "../Php-Ender-DemoWeb",
+      "path": "../『Aide』 Demo/Php-Ender-DemoWeb",
       "name": "Php-Ender-DemoWeb"
     },
     {
-      "path": "../Php-Ender-DemoApi",
+      "path": "../『Aide』 Demo/Php-Ender-DemoApi",
       "name": "Php-Ender-DemoApi"
     },
     {
-      "path": "../Php-Ender-DemoMySQL",
+      "path": "../『Aide』 Demo/Php-Ender-DemoMySQL",
       "name": "Php-Ender-DemoMySQL"
     },
     {
-      "path": "../Php-Ender-DemoSQLite",
+      "path": "../『Aide』 Demo/Php-Ender-DemoSQLite",
       "name": "Php-Ender-DemoSQLite"
     },
     {
-      "path": "../Php-Ender-DemoConsole",
+      "path": "../『Aide』 Demo/Php-Ender-DemoConsole",
       "name": "Php-Ender-DemoConsole"
     },
     {
-      "path": "../Php-Ender-DemoPlugins",
+      "path": "../『Aide』 Demo/Php-Ender-DemoPlugins",
       "name": "Php-Ender-DemoPlugins"
     },
     {
-      "path": "../Php-Ender-DemoRateLimiter",
+      "path": "../『Aide』 Demo/Php-Ender-DemoRateLimiter",
       "name": "Php-Ender-DemoRateLimiter"
     },
     {
-      "path": "../Php-Ender-DemoSecurity",
+      "path": "../『Aide』 Demo/Php-Ender-DemoSecurity",
       "name": "Php-Ender-DemoSecurity"
     },
     {
-      "path": "../Php-Ender-DemoWorker",
+      "path": "../『Aide』 Demo/Php-Ender-DemoWorker",
       "name": "Php-Ender-DemoWorker"
     },
     {
-      "path": "../Php-Ender-DemoSQLiteMessenger",
+      "path": "../『Aide』 Demo/Php-Ender-DemoSQLiteMessenger",
       "name": "Php-Ender-DemoSQLiteMessenger"
     },
     {
-      "path": "../Php-Ender-DemoStorageMigration",
+      "path": "../『Aide』 Demo/Php-Ender-DemoStorageMigration",
       "name": "Php-Ender-DemoStorageMigration"
     },
     {
-      "path": "../Php-Ender-DemoHttpMiddleware",
+      "path": "../『Aide』 Demo/Php-Ender-DemoHttpMiddleware",
       "name": "Php-Ender-DemoHttpMiddleware"
     },
     {
-      "path": "../Php-Ender-DemoHttpSecurity",
+      "path": "../『Aide』 Demo/Php-Ender-DemoHttpSecurity",
       "name": "Php-Ender-DemoHttpSecurity"
     },
     {
-      "path": "../Php-Ender-DemoDotEnv",
+      "path": "../『Aide』 Demo/Php-Ender-DemoDotEnv",
       "name": "Php-Ender-DemoDotEnv"
     }
   ],

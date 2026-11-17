@@ -1,6 +1,6 @@
 # Ender — espace de travail alpha.15
 
-Les sources vivent dans **69 projets Composer indépendants**, dont **15 applications**, accompagnés de quatre projets de support. Chaque projet Ender a son dossier frère Php-Ender-… ; Odyssey conserve Php-OdysseyTE et Php-OdysseyTEAdmin.
+Les sources vivent dans **69 projets Composer indépendants**, dont **15 applications**, accompagnés de quatre projets de support. Les composants et le squelette restent dans leurs dossiers Php-Ender-… ; les 14 démonstrations sont dans 『Aide』 Demo/Php-Ender-Demo…, chacune dans son propre dossier. Odyssey conserve Php-OdysseyTE et Php-OdysseyTEAdmin.
 
 Ce dossier contient l'inventaire, la configuration de l'éditeur et les outils de coordination. Les anciennes sources des exemples et les fichiers remplacés du squelette sont conservés uniquement comme archives privées dans var/alpha14-examples et var/alpha14-skeleton ; ils ne sont plus chargés par les applications.
 
@@ -20,7 +20,7 @@ Depuis le dossier parent contenant les projets :
     php Php-Ender-Workspace/tools/applications.php install
     php Php-Ender-Workspace/tools/applications.php test
 
-Chaque application possède son propre autoload et son propre lockfile. La dernière commande lance chaque scénario dans un processus distinct et inclut le cycle SQLite isolé. Le test MySQL requiert un schéma dédié explicitement choisi : voir [DemoMySQL](../Php-Ender-DemoMySQL/README.md). Php-Ender-Examples est maintenant un catalogue documentaire sans manifeste Composer.
+Chaque application possède son propre autoload et son propre lockfile. La dernière commande lance chaque scénario dans un processus distinct et inclut le cycle SQLite isolé. Le test MySQL requiert un schéma dédié explicitement choisi : voir [DemoMySQL](<../『Aide』 Demo/Php-Ender-DemoMySQL/README.md>). Php-Ender-Examples est maintenant un catalogue documentaire sans manifeste Composer.
 
 Les chemins entre projets sont relatifs ; le lecteur D: n'est pas requis. Les bibliothèques publiables ne dépendent pas de Workspace ou de QualityAssurance. Les consommateurs déclarent leurs dépôts Composer path locaux.
 
@@ -31,7 +31,7 @@ Les chemins entre projets sont relatifs ; le lecteur D: n'est pas requis. Les bi
     docker run --rm ender-separated-tests
     docker run --rm ender-separated-tests php ../Php-Ender-Workspace/tools/applications.php test
 
-L'export copie uniquement les projets recensés, conserve les dossiers frères et exclut vendor, var, caches et fichiers .local. Il refuse une destination existante ou interne aux sources. Il sert de contexte Docker, sans envoyer le disque D: entier. Les dépendances sont réinstallées depuis les lockfiles.
+L'export copie uniquement les projets recensés, conserve les chemins de l'inventaire, y compris le regroupement des démonstrations et exclut vendor, var, caches et fichiers .local. Il refuse une destination existante ou interne aux sources. Il sert de contexte Docker, sans envoyer le disque D: entier. Les dépendances sont réinstallées depuis les lockfiles.
 
 Le workflow conservé dans ci/snapshot.yml est ajouté à cet export. Il comprend PHP 8.4/8.5, YAML, les applications et MySQL réel. Les exécutions documentées sont locales ; aucun dépôt distant ni aucune exécution GitHub Actions ne sont revendiqués.
 

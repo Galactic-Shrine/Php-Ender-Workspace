@@ -110,7 +110,7 @@ jobs:
           ENDER_TEST_STORAGE_MYSQL_PASSWORD: ender_ci
         run: php vendor/bin/phpunit --configuration phpunit.integration.xml --filter "MysqlStorageIntegrationTest|DoctrineMysqlIntegrationTest|DoctrineExtensionsMysqlIntegrationTest"
       - name: Install MySQL application
-        run: composer --working-dir=../Php-Ender-DemoMySQL install --no-interaction --prefer-dist --no-progress --no-scripts
+        run: composer --working-dir="../『Aide』 Demo/Php-Ender-DemoMySQL" install --no-interaction --prefer-dist --no-progress --no-scripts
       - name: MySQL application migration and HTTP lifecycle
         env:
           ENDER_TEST_APP_DATABASE: ender_test_ci
@@ -118,4 +118,4 @@ jobs:
           DB_PORT: 3306
           DB_USER: root
           DB_PASSWORD: ender_ci
-        run: php ../Php-Ender-DemoMySQL/tests/database.php
+        run: php "../『Aide』 Demo/Php-Ender-DemoMySQL/tests/database.php"

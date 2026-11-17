@@ -25,7 +25,7 @@ $Count = 0;
 foreach ($Projects as $Project) {
     $Source = $SourceParent . '/' . $Project['directory'];
     $Output = $Destination . '/' . $Project['directory'];
-    mkdir($Output, 0700);
+    mkdir($Output, 0700, true);
     $Tree = new RecursiveCallbackFilterIterator(
         new RecursiveDirectoryIterator($Source, FilesystemIterator::SKIP_DOTS),
         static fn (SplFileInfo $File): bool =>
@@ -43,7 +43,7 @@ foreach ($Projects as $Project) {
         }
     }
 }
-// The export is the CI checkout/build context; projects stay siblings on every OS.
+// Preserve the inventoried package/demo layout on every OS.
 mkdir($Destination . '/.github/workflows', 0700, true);
 if (!copy(dirname(__DIR__) . '/ci/snapshot.yml', $Destination . '/.github/workflows/ci.yml')) {
     throw new RuntimeException('Cannot export CI workflow.');
