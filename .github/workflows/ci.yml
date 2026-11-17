@@ -119,3 +119,11 @@ jobs:
           DB_USER: root
           DB_PASSWORD: ender_ci
         run: php "../『Aide』 Demo/Php-Ender-DemoMySQL/tests/database.php"
+      - name: MySQL authoritative application configuration
+        env:
+          ENDER_TEST_CONFIG_MYSQL_HOST: 127.0.0.1
+          ENDER_TEST_CONFIG_MYSQL_PORT: 3306
+          ENDER_TEST_CONFIG_MYSQL_DATABASE: ender_test_ci
+          ENDER_TEST_CONFIG_MYSQL_USER: root
+          ENDER_TEST_CONFIG_MYSQL_PASSWORD: ender_ci
+        run: php vendor/bin/phpunit --configuration phpunit.xml --filter testMysqlStoresAndReloadsCompleteConfiguration --do-not-record-test-run-history

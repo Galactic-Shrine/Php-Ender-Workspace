@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "version": "0.1.0-alpha.15",
+  "version": "0.1.0-alpha.16",
   "projects": [
     {
       "name": "galactic-shrine/odyssey",
@@ -454,5 +454,18 @@
     "evidence": "var/demos-location-9ff0c0ed214044dbbaa43801dd78a5bd",
     "directory": "『Aide』 Demo",
     "movedAt": "2026-11-17"
+  },
+  "configurationStorage": {
+    "backends": [
+      "mysql",
+      "sqlite",
+      "json",
+      "yaml"
+    ],
+    "authoritative": true,
+    "sourceBackup": "C:/Users/Kizuna/AppData/Local/Temp/Ender-alpha15-before-stored-config-8ad31f96e4634788855226e87a2d02a2.zip",
+    "schema": 1,
+    "legacyArchive": "var/alpha15-config-retired",
+    "sourceBackupSha256": "244A48DCE374D2600FFC749693060A48252C8A3FC2ADECA9D3ACC84A0F708D45"
   }
 }
