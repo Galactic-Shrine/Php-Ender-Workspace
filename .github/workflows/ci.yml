@@ -126,4 +126,4 @@ jobs:
           ENDER_TEST_CONFIG_MYSQL_DATABASE: ender_test_ci
           ENDER_TEST_CONFIG_MYSQL_USER: root
           ENDER_TEST_CONFIG_MYSQL_PASSWORD: ender_ci
-        run: php vendor/bin/phpunit --configuration phpunit.xml --filter testMysqlStoresAndReloadsCompleteConfiguration --do-not-record-test-run-history
+        run: php vendor/bin/phpunit --configuration phpunit.xml --filter "testMysqlStoresAndReloadsCompleteConfiguration|testMysqlRecipeLifecycleAndProfileStorage" --do-not-record-test-run-history

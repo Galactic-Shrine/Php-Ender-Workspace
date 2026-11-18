@@ -1,6 +1,6 @@
-# Ender — espace de travail alpha.16
+# Ender — espace de travail alpha.17
 
-Les sources vivent dans **69 projets Composer indépendants**, dont **15 applications**, accompagnés de quatre projets de support. Les composants et le squelette restent dans leurs dossiers Php-Ender-… ; les 14 démonstrations sont dans 『Aide』 Demo/Php-Ender-Demo…, chacune dans son propre dossier. Odyssey conserve Php-OdysseyTE et Php-OdysseyTEAdmin.
+Les sources vivent dans **72 projets Composer indépendants**, dont **15 applications**, accompagnés de six projets de support. Les composants et le squelette restent dans leurs dossiers Php-Ender-… ; les 14 démonstrations sont dans 『Aide』 Demo/Php-Ender-Demo…, chacune dans son propre dossier. Odyssey conserve Php-OdysseyTE et Php-OdysseyTEAdmin.
 
 Ce dossier contient l'inventaire, la configuration de l'éditeur et les outils de coordination. Les anciennes sources des exemples et les fichiers remplacés du squelette sont conservés uniquement comme archives privées dans var/alpha14-examples et var/alpha14-skeleton ; ils ne sont plus chargés par les applications.
 
@@ -9,7 +9,7 @@ Ce dossier contient l'inventaire, la configuration de l'éditeur et les outils d
 - [Architecture des applications](../Php-Ender-Documentation/APPLICATIONS.md).
 - [Inventaire détaillé](../Php-Ender-Documentation/PROJECTS.md).
 - [Catalogue des démonstrations](../Php-Ender-Examples/README.md).
-- [Validation alpha.16](../Php-Ender-Documentation/VALIDATION-ALPHA16.md).
+- [Validation alpha.17](../Php-Ender-Documentation/VALIDATION-ALPHA17.md).
 
 Depuis le dossier parent contenant les projets :
 
@@ -29,7 +29,7 @@ Les commandes install et test ci-dessus n'initialisent pas les configurations de
     php bin/console config:init --file=resources/configuration.initial.json --execute
     php bin/console config:status
 
-Les coordonnées de démarrage doivent être renseignées auparavant ; MySQL doit être disponible pour DemoMySQL. Le modèle est importé une seule fois et n'est pas lu au démarrage. Les anciennes configurations PHP sont archivées dans var/alpha15-config-retired. Voir [la migration alpha.16](../Php-Ender-Documentation/MIGRATION-ALPHA16.md).
+Les coordonnées de démarrage doivent être renseignées auparavant ; MySQL doit être disponible pour DemoMySQL. Le modèle est importé une seule fois et n'est pas lu au démarrage. Les anciennes configurations PHP sont archivées dans var/alpha15-config-retired. Voir [la migration alpha.17](../Php-Ender-Documentation/MIGRATION-ALPHA17.md).
 ## Export et CI
 
     php tools/export.php C:/Temp/ender-snapshot
