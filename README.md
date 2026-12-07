@@ -1,4 +1,4 @@
-# Ender — espace de travail alpha.17
+# Ender — espace de travail alpha.18
 
 Les sources vivent dans **72 projets Composer indépendants**, dont **15 applications**, accompagnés de six projets de support. Les composants et le squelette restent dans leurs dossiers Php-Ender-… ; les 14 démonstrations sont dans 『Aide』 Demo/Php-Ender-Demo…, chacune dans son propre dossier. Odyssey conserve Php-OdysseyTE et Php-OdysseyTEAdmin.
 

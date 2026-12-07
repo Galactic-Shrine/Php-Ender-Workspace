@@ -29,7 +29,7 @@ foreach ($Projects as $Project) {
     $Tree = new RecursiveCallbackFilterIterator(
         new RecursiveDirectoryIterator($Source, FilesystemIterator::SKIP_DOTS),
         static fn (SplFileInfo $File): bool =>
-            !in_array($File->getFilename(), ['vendor', 'var', '.git', '.phpunit.cache', 'coverage', '.vscode'], true)
+            !in_array($File->getFilename(), ['vendor', 'var', '.git', '.phpunit.cache', 'coverage', '.vs', '.vscode'], true)
             && !str_ends_with($File->getFilename(), '.local')
     );
     foreach (new RecursiveIteratorIterator($Tree, RecursiveIteratorIterator::SELF_FIRST) as $File) {

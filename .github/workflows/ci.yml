@@ -17,7 +17,7 @@ jobs:
       - uses: shivammathur/setup-php@v2
         with:
           php-version: ${{ matrix.php }}
-          extensions: dom, libxml, mbstring, xml, xmlwriter, pdo_sqlite, pdo_mysql, yaml
+          extensions: dom, intl, libxml, mbstring, xml, xmlwriter, pdo_sqlite, pdo_mysql, yaml
           coverage: none
           tools: composer:v2
       - name: Validate package manifests
