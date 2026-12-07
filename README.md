@@ -41,4 +41,4 @@ L'export copie uniquement les projets recensés, conserve les chemins de l'inven
 
 Le workflow conservé dans ci/snapshot.yml est ajouté à cet export. Il comprend PHP 8.4/8.5, YAML, les applications et MySQL réel. Les exécutions documentées sont locales ; aucun dépôt distant ni aucune exécution GitHub Actions ne sont revendiqués.
 
-Le futur générateur interactif sera en **C#**, dans son propre projet. Il n'est pas implémenté dans cette alpha.
+Le futur générateur interactif sera en **C#**, dans son propre projet. À la création d'un projet avec configuration SQL, il demandera si Ender et l'application utilisent une **base commune (par défaut)** ou deux bases séparées, et préparera les fichiers d'environnement correspondants. Ce choix ne fusionne pas les bases existantes. [Cadrage de configuration](../Php-Ender-Documentation/CONFIGURATION-TABLES.md). Le générateur n'est pas implémenté dans cette alpha.

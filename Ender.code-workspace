@@ -1,212 +1,220 @@
 {
     "folders": [
         {
-            "path": "../Php-Ender-Workspace",
-            "name": "Php-Ender-Workspace"
+            "name": "VSCode-Ender-CliTools",
+            "path": "../VSCode-Ender-CliTools"
         },
         {
-            "path": "../Php-Ender-QualityAssurance",
-            "name": "Php-Ender-QualityAssurance"
+            "name": "Php-Ender-Workspace",
+            "path": "."
         },
         {
-            "path": "../Php-Ender-Documentation",
-            "name": "Php-Ender-Documentation"
+            "name": "Php-Ender-QualityAssurance",
+            "path": "../Php-Ender-QualityAssurance"
         },
         {
-            "path": "../Php-Ender-Examples",
-            "name": "Php-Ender-Examples"
+            "name": "Php-Ender-Documentation",
+            "path": "../Php-Ender-Documentation"
         },
         {
-            "path": "../Php-OdysseyTE",
-            "name": "Php-OdysseyTE"
+            "name": "Php-Ender-Examples",
+            "path": "../Php-Ender-Examples"
         },
         {
-            "path": "../Php-OdysseyTEAdmin",
-            "name": "Php-OdysseyTEAdmin"
+            "name": "Php-OdysseyTE",
+            "path": "../Php-OdysseyTE"
         },
         {
-            "path": "../Php-Ender-SkeletonWeb",
-            "name": "Php-Ender-SkeletonWeb"
+            "name": "Php-OdysseyTEAdmin",
+            "path": "../Php-OdysseyTEAdmin"
         },
         {
-            "path": "../Php-Ender-AuthenticationRateLimiter",
-            "name": "Php-Ender-AuthenticationRateLimiter"
+            "name": "Php-OdysseyTE-Plugin-Duration",
+            "path": "../Php-OdysseyTE-Plugin-Duration"
         },
         {
-            "path": "../Php-Ender-GsId",
-            "name": "Php-Ender-GsId"
+            "name": "Php-Ender-SkeletonWeb",
+            "path": "../Php-Ender-SkeletonWeb"
         },
         {
-            "path": "../Php-Ender-HttpRateLimiter",
-            "name": "Php-Ender-HttpRateLimiter"
+            "name": "Php-Ender-AuthenticationRateLimiter",
+            "path": "../Php-Ender-AuthenticationRateLimiter"
         },
         {
-            "path": "../Php-Ender-HttpSecurity",
-            "name": "Php-Ender-HttpSecurity"
+            "name": "Php-Ender-GsId",
+            "path": "../Php-Ender-GsId"
         },
         {
-            "path": "../Php-Ender-HttpSession",
-            "name": "Php-Ender-HttpSession"
+            "name": "Php-Ender-HttpRateLimiter",
+            "path": "../Php-Ender-HttpRateLimiter"
         },
         {
-            "path": "../Php-Ender-OdysseyBridge",
-            "name": "Php-Ender-OdysseyBridge"
+            "name": "Php-Ender-HttpSecurity",
+            "path": "../Php-Ender-HttpSecurity"
         },
         {
-            "path": "../Php-Ender-OdysseyAdminBridge",
-            "name": "Php-Ender-OdysseyAdminBridge"
+            "name": "Php-Ender-HttpSession",
+            "path": "../Php-Ender-HttpSession"
         },
         {
-            "path": "../Php-Ender-OdysseyStorage",
-            "name": "Php-Ender-OdysseyStorage"
+            "name": "Php-Ender-OdysseyBridge",
+            "path": "../Php-Ender-OdysseyBridge"
         },
         {
-            "path": "../Php-Ender-RabbitMqMessenger",
-            "name": "Php-Ender-RabbitMqMessenger"
+            "name": "Php-Ender-OdysseyAdminBridge",
+            "path": "../Php-Ender-OdysseyAdminBridge"
         },
         {
-            "path": "../Php-Ender-RedisClient",
-            "name": "Php-Ender-RedisClient"
+            "name": "Php-Ender-OdysseyStorage",
+            "path": "../Php-Ender-OdysseyStorage"
         },
         {
-            "path": "../Php-Ender-RedisMessenger",
-            "name": "Php-Ender-RedisMessenger"
+            "name": "Php-Ender-RabbitMqMessenger",
+            "path": "../Php-Ender-RabbitMqMessenger"
         },
         {
-            "path": "../Php-Ender-RedisSession",
-            "name": "Php-Ender-RedisSession"
+            "name": "Php-Ender-RedisClient",
+            "path": "../Php-Ender-RedisClient"
         },
         {
-            "path": "../Php-Ender-SQLiteMessenger",
-            "name": "Php-Ender-SQLiteMessenger"
+            "name": "Php-Ender-RedisMessenger",
+            "path": "../Php-Ender-RedisMessenger"
         },
         {
-            "path": "../Php-Ender-SQLiteRateLimiter",
-            "name": "Php-Ender-SQLiteRateLimiter"
+            "name": "Php-Ender-RedisSession",
+            "path": "../Php-Ender-RedisSession"
         },
         {
-            "path": "../Php-Ender-SQLiteSession",
-            "name": "Php-Ender-SQLiteSession"
+            "name": "Php-Ender-SQLiteMessenger",
+            "path": "../Php-Ender-SQLiteMessenger"
         },
         {
-            "path": "../Php-Ender-StorageConfig",
-            "name": "Php-Ender-StorageConfig"
+            "name": "Php-Ender-SQLiteRateLimiter",
+            "path": "../Php-Ender-SQLiteRateLimiter"
         },
         {
-            "path": "../Php-Ender-ExceptionBundle",
-            "name": "Php-Ender-ExceptionBundle"
+            "name": "Php-Ender-SQLiteSession",
+            "path": "../Php-Ender-SQLiteSession"
         },
         {
-            "path": "../Php-Ender-FrameworkBundle",
-            "name": "Php-Ender-FrameworkBundle"
+            "name": "Php-Ender-StorageConfig",
+            "path": "../Php-Ender-StorageConfig"
         },
         {
-            "path": "../Php-Ender-WebAppBundle",
-            "name": "Php-Ender-WebAppBundle"
+            "name": "Php-Ender-ExceptionBundle",
+            "path": "../Php-Ender-ExceptionBundle"
         },
         {
-            "path": "../Php-Ender-Asset",
-            "name": "Php-Ender-Asset"
+            "name": "Php-Ender-FrameworkBundle",
+            "path": "../Php-Ender-FrameworkBundle"
         },
         {
-            "path": "../Php-Ender-Authentication",
-            "name": "Php-Ender-Authentication"
+            "name": "Php-Ender-WebAppBundle",
+            "path": "../Php-Ender-WebAppBundle"
         },
         {
-            "path": "../Php-Ender-Config",
-            "name": "Php-Ender-Config"
+            "name": "Php-Ender-Asset",
+            "path": "../Php-Ender-Asset"
         },
         {
-            "path": "../Php-Ender-Console",
-            "name": "Php-Ender-Console"
+            "name": "Php-Ender-Authentication",
+            "path": "../Php-Ender-Authentication"
         },
         {
-            "path": "../Php-Ender-Csrf",
-            "name": "Php-Ender-Csrf"
+            "name": "Php-Ender-Config",
+            "path": "../Php-Ender-Config"
         },
         {
-            "path": "../Php-Ender-DependencyInjection",
-            "name": "Php-Ender-DependencyInjection"
+            "name": "Php-Ender-Console",
+            "path": "../Php-Ender-Console"
         },
         {
-            "path": "../Php-Ender-DotEnv",
-            "name": "Php-Ender-DotEnv"
+            "name": "Php-Ender-Csrf",
+            "path": "../Php-Ender-Csrf"
         },
         {
-            "path": "../Php-Ender-EventDispatcher",
-            "name": "Php-Ender-EventDispatcher"
+            "name": "Php-Ender-DependencyInjection",
+            "path": "../Php-Ender-DependencyInjection"
         },
         {
-            "path": "../Php-Ender-HttpFoundation",
-            "name": "Php-Ender-HttpFoundation"
+            "name": "Php-Ender-DotEnv",
+            "path": "../Php-Ender-DotEnv"
         },
         {
-            "path": "../Php-Ender-HttpKernel",
-            "name": "Php-Ender-HttpKernel"
+            "name": "Php-Ender-EventDispatcher",
+            "path": "../Php-Ender-EventDispatcher"
         },
         {
-            "path": "../Php-Ender-Identity",
-            "name": "Php-Ender-Identity"
+            "name": "Php-Ender-HttpFoundation",
+            "path": "../Php-Ender-HttpFoundation"
         },
         {
-            "path": "../Php-Ender-Messenger",
-            "name": "Php-Ender-Messenger"
+            "name": "Php-Ender-HttpKernel",
+            "path": "../Php-Ender-HttpKernel"
         },
         {
-            "path": "../Php-Ender-Plugins",
-            "name": "Php-Ender-Plugins"
+            "name": "Php-Ender-Identity",
+            "path": "../Php-Ender-Identity"
         },
         {
-            "path": "../Php-Ender-RateLimiter",
-            "name": "Php-Ender-RateLimiter"
+            "name": "Php-Ender-Messenger",
+            "path": "../Php-Ender-Messenger"
         },
         {
-            "path": "../Php-Ender-Routing",
-            "name": "Php-Ender-Routing"
+            "name": "Php-Ender-Plugins",
+            "path": "../Php-Ender-Plugins"
         },
         {
-            "path": "../Php-Ender-Runtime",
-            "name": "Php-Ender-Runtime"
+            "name": "Php-Ender-RateLimiter",
+            "path": "../Php-Ender-RateLimiter"
         },
         {
-            "path": "../Php-Ender-Security",
-            "name": "Php-Ender-Security"
+            "name": "Php-Ender-Routing",
+            "path": "../Php-Ender-Routing"
         },
         {
-            "path": "../Php-Ender-Session",
-            "name": "Php-Ender-Session"
+            "name": "Php-Ender-Runtime",
+            "path": "../Php-Ender-Runtime"
         },
         {
-            "path": "../Php-Ender-Storage",
-            "name": "Php-Ender-Storage"
+            "name": "Php-Ender-Security",
+            "path": "../Php-Ender-Security"
         },
         {
-            "path": "../Php-Ender-Template",
-            "name": "Php-Ender-Template"
+            "name": "Php-Ender-Session",
+            "path": "../Php-Ender-Session"
         },
         {
-            "path": "../Php-Ender-TextManager",
-            "name": "Php-Ender-TextManager"
+            "name": "Php-Ender-Storage",
+            "path": "../Php-Ender-Storage"
         },
         {
-            "path": "../Php-Ender-Worker",
-            "name": "Php-Ender-Worker"
+            "name": "Php-Ender-Template",
+            "path": "../Php-Ender-Template"
         },
         {
-            "path": "../Php-Ender-IdentityContracts",
-            "name": "Php-Ender-IdentityContracts"
+            "name": "Php-Ender-TextManager",
+            "path": "../Php-Ender-TextManager"
         },
         {
-            "path": "../Php-Ender-TranslationContracts",
-            "name": "Php-Ender-TranslationContracts"
+            "name": "Php-Ender-Worker",
+            "path": "../Php-Ender-Worker"
         },
         {
-            "path": "../Php-Ender-Framework",
-            "name": "Php-Ender-Framework"
+            "name": "Php-Ender-IdentityContracts",
+            "path": "../Php-Ender-IdentityContracts"
         },
         {
-            "path": "../Php-Ender-WebApp",
-            "name": "Php-Ender-WebApp"
+            "name": "Php-Ender-TranslationContracts",
+            "path": "../Php-Ender-TranslationContracts"
+        },
+        {
+            "name": "Php-Ender-Framework",
+            "path": "../Php-Ender-Framework"
+        },
+        {
+            "name": "Php-Ender-WebApp",
+            "path": "../Php-Ender-WebApp"
         },
         {
             "name": "Php-Ender-StorageMigration",
@@ -225,86 +233,91 @@
             "path": "../Php-Ender-DoctrineMigrations"
         },
         {
-            "path": "../Php-Ender-DoctrineGsId",
-            "name": "Php-Ender-DoctrineGsId"
+            "name": "Php-Ender-DoctrineGsId",
+            "path": "../Php-Ender-DoctrineGsId"
         },
         {
-            "path": "../Php-Ender-DoctrineConsole",
-            "name": "Php-Ender-DoctrineConsole"
+            "name": "Php-Ender-DoctrineConsole",
+            "path": "../Php-Ender-DoctrineConsole"
         },
         {
-            "path": "../Php-Ender-Application",
-            "name": "Php-Ender-Application"
+            "name": "Php-Ender-Application",
+            "path": "../Php-Ender-Application"
         },
         {
-            "path": "../『Aide』 Demo/Php-Ender-DemoWeb",
-            "name": "Php-Ender-DemoWeb"
+            "name": "Php-Ender-DemoWeb",
+            "path": "../『Aide』 Demo/Php-Ender-DemoWeb"
         },
         {
-            "path": "../『Aide』 Demo/Php-Ender-DemoApi",
-            "name": "Php-Ender-DemoApi"
+            "name": "Php-Ender-DemoApi",
+            "path": "../『Aide』 Demo/Php-Ender-DemoApi"
         },
         {
-            "path": "../『Aide』 Demo/Php-Ender-DemoMySQL",
-            "name": "Php-Ender-DemoMySQL"
+            "name": "Php-Ender-DemoMySQL",
+            "path": "../『Aide』 Demo/Php-Ender-DemoMySQL"
         },
         {
-            "path": "../『Aide』 Demo/Php-Ender-DemoSQLite",
-            "name": "Php-Ender-DemoSQLite"
+            "name": "Php-Ender-DemoSQLite",
+            "path": "../『Aide』 Demo/Php-Ender-DemoSQLite"
         },
         {
-            "path": "../『Aide』 Demo/Php-Ender-DemoConsole",
-            "name": "Php-Ender-DemoConsole"
+            "name": "Php-Ender-DemoConsole",
+            "path": "../『Aide』 Demo/Php-Ender-DemoConsole"
         },
         {
-            "path": "../『Aide』 Demo/Php-Ender-DemoPlugins",
-            "name": "Php-Ender-DemoPlugins"
+            "name": "Php-Ender-DemoPlugins",
+            "path": "../『Aide』 Demo/Php-Ender-DemoPlugins"
         },
         {
-            "path": "../『Aide』 Demo/Php-Ender-DemoRateLimiter",
-            "name": "Php-Ender-DemoRateLimiter"
+            "name": "Php-Ender-DemoRateLimiter",
+            "path": "../『Aide』 Demo/Php-Ender-DemoRateLimiter"
         },
         {
-            "path": "../『Aide』 Demo/Php-Ender-DemoSecurity",
-            "name": "Php-Ender-DemoSecurity"
+            "name": "Php-Ender-DemoSecurity",
+            "path": "../『Aide』 Demo/Php-Ender-DemoSecurity"
         },
         {
-            "path": "../『Aide』 Demo/Php-Ender-DemoWorker",
-            "name": "Php-Ender-DemoWorker"
+            "name": "Php-Ender-DemoWorker",
+            "path": "../『Aide』 Demo/Php-Ender-DemoWorker"
         },
         {
-            "path": "../『Aide』 Demo/Php-Ender-DemoSQLiteMessenger",
-            "name": "Php-Ender-DemoSQLiteMessenger"
+            "name": "Php-Ender-DemoSQLiteMessenger",
+            "path": "../『Aide』 Demo/Php-Ender-DemoSQLiteMessenger"
         },
         {
-            "path": "../『Aide』 Demo/Php-Ender-DemoStorageMigration",
-            "name": "Php-Ender-DemoStorageMigration"
+            "name": "Php-Ender-DemoStorageMigration",
+            "path": "../『Aide』 Demo/Php-Ender-DemoStorageMigration"
         },
         {
-            "path": "../『Aide』 Demo/Php-Ender-DemoHttpMiddleware",
-            "name": "Php-Ender-DemoHttpMiddleware"
+            "name": "Php-Ender-DemoHttpMiddleware",
+            "path": "../『Aide』 Demo/Php-Ender-DemoHttpMiddleware"
         },
         {
-            "path": "../『Aide』 Demo/Php-Ender-DemoHttpSecurity",
-            "name": "Php-Ender-DemoHttpSecurity"
+            "name": "Php-Ender-DemoHttpSecurity",
+            "path": "../『Aide』 Demo/Php-Ender-DemoHttpSecurity"
         },
         {
-            "path": "../『Aide』 Demo/Php-Ender-DemoDotEnv",
-            "name": "Php-Ender-DemoDotEnv"
+            "name": "Php-Ender-DemoDotEnv",
+            "path": "../『Aide』 Demo/Php-Ender-DemoDotEnv"
         },
         {
+            "name": "Php-Ender-DevTool",
             "path": "../Php-Ender-DevTool"
         },
         {
+            "name": "Php-Ender-DevToolDoctrine",
             "path": "../Php-Ender-DevToolDoctrine"
         },
         {
+            "name": "Php-Ender-Recipes",
             "path": "../Php-Ender-Recipes"
         },
         {
+            "name": "Php-Ender-RecipesOfficial",
             "path": "../Php-Ender-RecipesOfficial"
         },
         {
+            "name": "Php-Ender-RecipesContrib",
             "path": "../Php-Ender-RecipesContrib"
         }
     ],
