@@ -207,12 +207,6 @@
             "kind": "package"
         },
         {
-            "name": "ender/plugins",
-            "directory": "Php-Ender-Plugins",
-            "previous": "src/GalacticShrine/Ender/Component/Plugin",
-            "kind": "package"
-        },
-        {
             "name": "ender/rate-limiter",
             "directory": "Php-Ender-RateLimiter",
             "previous": "src/GalacticShrine/Ender/Component/RateLimiter",
@@ -363,12 +357,6 @@
             "name": "ender/demo-console"
         },
         {
-            "directory": "『Aide』 Demo/Php-Ender-DemoPlugins",
-            "previous": null,
-            "kind": "application",
-            "name": "ender/demo-plugins"
-        },
-        {
             "directory": "『Aide』 Demo/Php-Ender-DemoRateLimiter",
             "previous": null,
             "kind": "application",
@@ -433,6 +421,24 @@
             "directory": "Php-Ender-Recipes",
             "kind": "package",
             "previous": null
+        },
+        {
+            "name": "ender/composer-extension",
+            "directory": "Php-Ender-ComposerExtension",
+            "kind": "package",
+            "previous": null
+        },
+        {
+            "name": "ender/recipes-official",
+            "directory": "Php-Ender-RecipesOfficial",
+            "kind": "package",
+            "previous": null
+        },
+        {
+            "name": "ender/recipes-contrib",
+            "directory": "Php-Ender-RecipesContrib",
+            "kind": "package",
+            "previous": null
         }
     ],
     "support": [
@@ -451,14 +457,6 @@
         {
             "role": "Catalogue linking independent demonstration applications",
             "directory": "Php-Ender-Examples"
-        },
-        {
-            "directory": "Php-Ender-RecipesOfficial",
-            "role": "Official declarative recipe catalog"
-        },
-        {
-            "directory": "Php-Ender-RecipesContrib",
-            "role": "Contributed declarative recipe catalog"
         }
     ],
     "migration": {

@@ -1,8 +1,16 @@
 {
     "folders": [
         {
+            "name": "EnderFramework",
+            "path": "../『Projet』 Ressource/EnderFramework"
+        },
+        {
             "name": "VSCode-Ender-CliTools",
             "path": "../VSCode-Ender-CliTools"
+        },
+        {
+            "name": "CSharp-Ender-Cli",
+            "path": "../CSharp-Ender-Cli"
         },
         {
             "name": "Php-Ender-Workspace",
@@ -161,10 +169,6 @@
             "path": "../Php-Ender-Messenger"
         },
         {
-            "name": "Php-Ender-Plugins",
-            "path": "../Php-Ender-Plugins"
-        },
-        {
             "name": "Php-Ender-RateLimiter",
             "path": "../Php-Ender-RateLimiter"
         },
@@ -265,10 +269,6 @@
             "path": "../『Aide』 Demo/Php-Ender-DemoConsole"
         },
         {
-            "name": "Php-Ender-DemoPlugins",
-            "path": "../『Aide』 Demo/Php-Ender-DemoPlugins"
-        },
-        {
             "name": "Php-Ender-DemoRateLimiter",
             "path": "../『Aide』 Demo/Php-Ender-DemoRateLimiter"
         },
@@ -311,6 +311,10 @@
         {
             "name": "Php-Ender-Recipes",
             "path": "../Php-Ender-Recipes"
+        },
+        {
+            "name": "Php-Ender-ComposerExtension",
+            "path": "../Php-Ender-ComposerExtension"
         },
         {
             "name": "Php-Ender-RecipesOfficial",
