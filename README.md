@@ -5,6 +5,7 @@
 <p align="center"><strong>Nom court</strong> Ender Workspace<br />
 <strong>Acronyme</strong> G.S.E.W.<br />
 <strong>Langage</strong> PHP 8.4 minimum<br />
+<strong>Ender 1.x</strong> PHP 8.4 et 8.5<br />
 <strong>Dépôt</strong> Php-Ender-Workspace</p>
 
 <p align="center"><a href="README.en.md">English</a> | <strong>Français</strong></p>
@@ -26,7 +27,7 @@
   <tbody>
     <tr>
       <td align="center">
-        <a href="https://github.com/GsKizuna"><img src="https://avatars.githubusercontent.com/u/2974534?v=4&amp;s=80" width="80" alt=""/><br/><strong>GS Kizuna</strong></a><br/>
+        <a href="https://github.com/GsKizuna"><img src="https://avatars.githubusercontent.com/u/2974534?v=4&amp;s=80" width="80" alt=""/><br/><strong>GsKizuna</strong></a><br/>
         <a href="https://github.com/Galactic-Shrine/Php-Ender-Workspace/commits?author=GsKizuna" title="Code">💻 Code</a>
       </td>
     </tr>
